@@ -1,12 +1,3 @@
-# BrandTrace AI — Explainable Brand Compliance Platform
-
-**TechCircuit — Round 2: The Build**  
-**Participant:** Sriram Mulukuntla  
-**Team Name:** `SRIRAMMULUKUNTLA11`  
-**Status:** Round 2 MVP Complete & Judge-Ready  
-
----
-
 ## 1. Project Overview
 
 **BrandTrace AI** is an explainable brand compliance platform designed to audit written marketing copy, social announcements, advertising copy, and external communications against approved organizational brand guidelines before publication. 
